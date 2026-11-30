@@ -23,7 +23,7 @@ ORHD,Orascom Development Egypt S.A.E.,Hotels and Motels,66.2,76.4,60.0,56.2,35.0
 EXPA,Export Development Bank of Egypt (S.A.E.),Commercial Banks,65.5,70.2,56.8,67.3,70.7,0,4/4,14.23,3.53,0.92908,29.85,46.79,32.853,33.079,0.07,,29735378,n/a,,,2026-11-29
 SAUD,alBaraka Bank Egypt S.A.E.,Commercial Banks,65.3,83.9,48.7,42.9,51.1,7.1,4/4,21.77,4.7,0.91531,25.13,38.45,16.056,7.076,0.389,3.83,5217551,n/a,,,2026-11-29
 CSAG,Canal Shipping Agencies Company,Water Transportation,65.3,29.2,97.0,58.9,22.7,9.4,4/4,38.18,10.04,6.68772,69.47,684.93,46.248,5.089,,7.64,6812419,n/a,,,2026-11-29
-MICH,Misr Chemical Industries Co.,Chemicals and Allied Products,65.3,46.4,81.7,24.1,78.0,9.2,4/4,45.02,10.26,3.39465,37.47,43.75,12.978,-23.061,0.179,7.22,5283277,n/a,,,2026-11-26
+MICH,Misr Chemical Industries Co.,Chemicals and Allied Products,65.3,46.4,81.7,24.1,78.0,9.2,4/4,45.02,10.26,3.39465,37.47,43.75,12.978,-23.061,0.179,7.22,8948805,n/a,,,2026-11-29
 ROTO,Rowad Tourism Company,Hotels and Motels,65.3,46.8,41.3,85.6,84.2,4.8,4/4,30.45,15.93,3.19501,16.58,15.83,47.264,,0.14,1.56,9171570,n/a,,,2026-11-29
 CCAP,QALA For Financial Investments,"Investors, not elsewhere classified",64.5,87.2,32.6,80.4,56.6,0,4/4,5.52,8.28,,46.34,1.45,43.504,,0.616,,187192192,n/a,,,2026-11-29
 GIHD,Gharbia Islamic Housing Development Company,"Land Subdividers and Developers, Except Cemeteries",64.2,21.8,76.9,96.9,69.1,0,4/4,46,21.39,4.57146,23.93,84.67,247.786,211.409,,,11036412,n/a,,,2026-11-26
@@ -58,7 +58,7 @@ GRCA,Grand Capital for Financial Investments,"Security Brokers, Dealers, and Flo
 ACGC,Arabia Cotton Ginning Company,Textile Mill Products,51.8,68.3,39.7,11.2,74.3,5.5,4/4,14.08,11.21,1.66933,14.41,11.75,-19.872,-24.417,0.35,1.64,17536710,n/a,,,2026-11-26
 ACAP,A Capital Holding,"Land Subdividers and Developers, Except Cemeteries",51.5,60.0,50.5,70.0,5.3,0,4/4,6.84,11.26,3.00545,42.0,12.14,117.611,16.556,1.794,,14959101,n/a,,,2026-11-29
 PHDC,Palm Hills Developments S.A.E.,"Land Subdividers and Developers, Except Cemeteries",50.8,77.5,33.2,44.9,7.4,5.3,4/4,11.34,7.87,1.69371,22.17,10.07,26.125,1.088,1.71,0.9,323348794,Strong Buy,17.78,56.79,2026-11-29
-ZEOT,Extracted Oil & Derivatives Co.,Fats And Oils,50.0,38.7,37.1,56.7,72.3,2.3,4/4,12.77,39.26,9.97138,25.44,1.39,28.272,,0.144,0.84,32848871,n/a,,,2026-11-26
+ZEOT,Extracted Oil & Derivatives Co.,Fats And Oils,50.0,38.7,37.1,56.7,72.3,2.3,4/4,12.77,39.26,9.97138,25.44,1.39,28.272,,0.144,0.84,17541855,n/a,,,2026-11-29
 GTWL,Golden Textiles & Clothes Wool,Textile Mill Products,49.9,55.8,31.8,57.0,55.8,1.0,4/4,124,17.75,1.8286,12.03,11.37,22.972,25.456,0.802,0.4,147242808,n/a,,,2026-11-26
 ICFC,International Company for Fertilizers and Chemicals S.A.E,Miscellaneous Non-durable Goods,49.0,,49.2,56.6,35.9,0,3/4,27.65,14.18,,24.28,5.62,45.735,3.928,0.137,,14056873,n/a,,,2026-11-26
 SKPC,Sidi Kerir Petrochemicals Co.,Industrial Organic Chemicals,48.9,60.1,30.9,21.5,74.7,5.0,4/4,14.7,19.29,2.14249,14.67,4.84,21.054,-47.496,0.267,3.33,32218769,Hold,17.36,18.1,2026-11-29
@@ -69,17 +69,17 @@ AMER,Amer Group Holding Company S.A.E.,Real Estate,47.9,57.6,25.7,76.9,24.6,0,4/
 MBEG,M.B Engineering,Switchgear and Switchboard Apparatus,47.1,,23.4,91.8,20.2,0,3/4,4.94,25.65,,11.84,4.86,66.221,,0.949,,8047779,n/a,,,2026-11-26
 PHAR,Egyptian International Pharmaceutical Industries Company,Pharmaceutical Preparations,46.4,56.1,45.1,40.2,19.9,3.0,4/4,99.11,13.07,2.77138,20.51,12.55,12.078,8.332,1.651,1.5,12926719,Hold,111.29,12.29,2026-11-29
 TAQA,TAQA Arabia S.A.E.,"Petroleum and Petroleum Products Wholesalers, Except Bulk Stations and Terminals",45.7,54.3,38.0,71.4,1.1,0,4/4,13.46,14.03,4.06315,30.99,4.34,30.005,52.367,2.625,,16943448,n/a,,,2026-11-29
-LCSW,Lecico Egypt (S.A.E.),Pottery And Related Products,45.6,78.0,16.3,31.3,63.0,0,4/4,43.34,14.29,0.83646,8.26,2.69,20.017,-15.079,0.781,,61061033,n/a,,,2026-11-26
+LCSW,Lecico Egypt (S.A.E.),Pottery And Related Products,45.6,78.0,16.3,31.3,63.0,0,4/4,43.34,14.29,0.83646,8.26,2.69,20.017,-15.079,0.781,,32568970,n/a,,,2026-11-29
 PRDC,Pioneers Properties For Urban Development - PRE Group,Real Estate,45.5,74.0,16.2,34.0,35.2,4.7,4/4,6.17,11.21,0.9733,6.87,8.86,17.152,,0.739,1.52,18315219,n/a,,,2026-11-29
 RAYA,Raya Holding Company for Financial Investments (S.A.E),"Computer Programming, Data Processing, And Other Computer Related Services",45.1,72.7,32.9,33.0,23.7,1.6,4/4,6.06,12.78,3.59525,30.54,3.05,16.805,-6.115,2.914,0.65,35279781,n/a,,,2026-11-29
 COPR,Copper for Commercial Investment & Real Estate Development,Real Estate,45.0,30.0,47.4,,70.1,0,3/4,0.413,38.09,2.60746,11.07,20.94,,,,,40596104,n/a,,,2026-11-29
 NIPH,Nile Pharmaceuticals and Chemical Industries Company,Pharmaceutical Preparations,44.3,13.2,52.9,81.9,13.8,1.9,4/4,276,54.41,12.88594,28.26,12.04,65.476,103.909,1.453,0.72,62947872,n/a,,,2026-11-29
-GPIM,GPI for Urban Growth,"Land Subdividers and Developers, Except Cemeteries",42.6,3.9,38.9,75.0,73.2,0,4/4,1.55,228.75,13.41199,7.92,24.32,154.907,22.265,,,18366558,n/a,,,2026-11-26
+GPIM,GPI for Urban Growth,"Land Subdividers and Developers, Except Cemeteries",42.6,3.9,38.9,75.0,73.2,0,4/4,1.55,228.75,13.41199,7.92,24.32,154.907,22.265,,,14707080,n/a,,,2026-11-29
 NARE,Naeem Real Estate Holding Group,Engineering Services,42.1,51.8,43.5,19.4,57.5,0,4/4,12.97,15.29,0.72097,6.16,39.67,-3.547,-12.113,0.006,,7666943,n/a,,,2026-11-29
 EMFD,Emaar Misr for Development Company (S.A.E.),"Land Subdividers and Developers, Except Cemeteries",41.9,65.0,37.5,11.3,55.5,0,4/4,12.25,10.25,0.94783,10.53,30.8,-5.962,-38.438,0.052,,29672085,n/a,,,2026-11-29
 BTFH,Beltone Holding S.A.E,"Security and Commodity Brokers, Dealers, Exchanges, and Services",38.3,61.2,10.5,37.4,50.0,0,4/4,2.17,26.77,0.96427,4.32,5.44,137.029,-57.929,2.745,,55073083,n/a,,,2026-11-26
 UEGC,"El-Saeed Company for Contracting and Real Estate Investment ""SCCD"" (S.A.E.)",Heavy Construction Other Than Building Construction Contractors,36.3,72.3,5.4,22.3,49.5,0,4/4,1.4,23.55,0.7881,3.17,1.94,26.193,-60.694,1.262,,6028849,n/a,,,2026-11-26
-BIOC,GlaxoSmithKline S.A.E,Pharmaceutical Preparations,36.2,8.9,33.6,68.8,39.7,0.3,4/4,373.3,104.43,13.78016,14.34,8.05,-0.896,213.153,0.911,0.2,111258332,n/a,,,2026-11-26
+BIOC,GlaxoSmithKline S.A.E,Pharmaceutical Preparations,36.2,8.9,33.6,68.8,39.7,0.3,4/4,373.3,104.43,13.78016,14.34,8.05,-0.896,213.153,0.911,0.2,75894876,n/a,,,2026-11-29
 INFI,Ismailia National Co. for Food Industries,"Canned, Frozen, And Preserved Fruits, Vegetables, and Food Specialties",34.9,13.2,52.9,15.3,74.6,0.0,4/4,144.72,53.84,10.61971,20.69,12.98,7.284,-33.051,0.049,0.11,33591972,n/a,,,2026-11-29
 MOSC,Misr Oils & Soap,"Soap, Detergents, And Cleaning Preparations; Perfumes, Cosmetics, and Other Toilet Preparations",34.2,40.7,57.8,15.5,4.1,0.2,4/4,283.41,23.23,14.56866,83.49,2.26,7.369,,,0.18,6475635,n/a,,,2026-11-26
 NCCW,Nasr Company for Civil Works,Heavy Construction Other Than Building Construction Contractors,34.0,29.3,44.0,15.3,54.4,0,4/4,5.16,26.41,4.06105,16.99,18.0,-14.348,-24.775,0.336,,5123514,n/a,,,2026-11-29
@@ -98,4 +98,4 @@ CCRS,Gulf Canadian Company for Arab Real Estate Investment,Real Estate,23.3,21.4
 CRST,Creast Mark For Contracting And Real Estate Development,"Water, Sewer, Pipeline, and Communications and Power Line Construction",22.2,20.4,23.3,3.4,55.1,0,4/4,1.39,38.91,5.00328,6.4,16.1,-20.501,-63.838,0.043,,443928622,n/a,,,2026-11-29
 KABO,El-Nasr Clothing & Textiles Co. (KABO),Apparel and Other Finished Products Made From Fabrics and Similar Materials,16.3,17.6,6.4,16.4,33.2,0,4/4,7.5,135.05,8.39689,2.36,2.3,21.364,-80.102,0.485,,11930625,n/a,,,2026-11-29
 MEPA,Medical Packaging Company,"Converted Paper And Paperboard Products, Except Containers And Boxes",16.2,17.6,12.5,1.1,46.0,0,4/4,1.28,163.16,3.74198,2.45,5.41,-25.131,-85.345,0.177,,5951796,n/a,,,2026-11-29
-SPIN,Alexandria Spinning & Weaving Co.,Textile Mill Products,11.7,10.4,1.0,7.2,38.9,0.7,4/4,14.71,1067.64,7.04272,0.66,0.73,-10.15,,0.53,0.3,6027628,n/a,,,2026-11-26
+SPIN,Alexandria Spinning & Weaving Co.,Textile Mill Products,11.7,10.4,1.0,7.2,38.9,0.7,4/4,14.71,1067.64,7.04272,0.66,0.73,-10.15,,0.53,0.3,14242104,n/a,,,2026-11-29
