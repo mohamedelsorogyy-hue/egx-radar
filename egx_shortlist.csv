@@ -1,11 +1,11 @@
 ﻿symbol,name,industry,score,scoreValue,scoreQuality,scoreGrowth,scoreSafety,scoreBonus,dataCoverage,price,peRatio,pbRatio,roe,netMargin,revenueGrowth,netIncomeGrowth,debtEquity,dividendYield,dollarVolume,analystRating,priceTarget,upsidePct,lastTradeDate
 HELI,Heliopolis Co. for Housing & Development,"Land Subdividers and Developers, Except Cemeteries",82.7,58.7,82.3,90.8,58.9,8.9,4/4,6.48,6.72,2.48226,40.04,72.97,261.728,101.114,0.587,7.05,40449002,Strong Buy,10.78,66.36,2026-12-06
 MFPC,Misr Fertilizer Production Company,Agricultural Chemicals,81.2,61.9,77.9,80.0,86.9,6.2,4/4,38.55,7.31,2.45604,35.21,45.61,46.245,43.334,0.003,6.47,115135897,Buy,46.5,20.62,2026-12-06
-EGAL,Egypt Aluminum,Primary Production of Aluminum,80.1,60.1,84.2,68.1,94.5,5.5,4/4,296.51,7.76,3.60878,55.06,29.15,23.051,52.09,0.006,2.74,40713195,Buy,382.57,29.02,2026-12-06
+EGAL,Egypt Aluminum,Primary Production of Aluminum,80.2,60.5,84.2,68.1,94.5,5.5,4/4,296.51,7.76,3.60878,55.06,29.15,23.051,52.09,0.006,2.74,40713195,Buy,382.57,29.02,2026-12-06
 MCQE,Misr Cement (Qena) Company (S.A.E),"Cement, Hydraulic",76.9,61.1,85.3,92.1,52.7,2.0,4/4,179.7,6.52,4.82177,87.84,24.51,42.917,222.126,0.065,0.57,7262036,Hold,213.45,18.78,2026-12-06
 MBSC,Misr Beni Suef Cement Co. S.A.E,"Cement, Hydraulic",76.5,64.0,95.2,60.5,65.4,3.8,4/4,336,5.06,3.28143,95.48,50.86,12.443,58.982,0.016,1.83,24812928,Hold,396.35,17.96,2026-12-06
 DTPP,Delta Co. For Printing & Packaging S.A.E,Commercial Printing,74.6,60.1,72.0,83.1,49.8,6.8,4/4,57.76,9.26,4.2845,61.95,13.38,29.485,121.481,1.082,3.99,10321192,n/a,,,2026-12-06
-ARCC,Arabian Cement Company S.A.E.,"Cement, Hydraulic",73.8,60.0,87.7,61.9,63.9,4.4,4/4,67.09,6.16,4.44511,79.58,30.55,20.132,36.04,0.28,4.38,20617294,Buy,78.23,16.6,2026-12-06
+ARCC,Arabian Cement Company S.A.E.,"Cement, Hydraulic",73.8,60.0,87.7,61.9,63.9,4.4,4/4,67.09,6.16,4.44975,79.58,30.55,20.132,36.04,0.28,4.38,20617294,Buy,78.23,16.6,2026-12-06
 HDBK,Housing and Development Bank- Egypt (S.A.E),Commercial Banks,73.5,68.0,77.3,54.9,89.4,2.8,4/4,103.02,5.26,2.10316,45.21,60.12,20.96,17.166,0.03,2.47,14107147,Hold,84.19,-18.28,2026-12-06
 QNBE,Qatar National Bank,Commercial Banks,73.4,83.1,56.1,59.7,76.3,5.2,4/4,57,3.96,0.89546,29.3,49.78,23.003,25.697,0.037,3.51,8770590,Strong Buy,70.36,23.44,2026-12-06
 ZMID,Zahraa El Maadi Investment and Development Company SAE,Real Estate,72.2,49.1,82.7,73.3,52.6,6.4,4/4,6.81,9.88,2.58332,35.2,62.65,40.342,33.228,,3.67,77778079,n/a,,,2026-12-03
@@ -29,7 +29,7 @@ CCAP,QALA For Financial Investments,"Investors, not elsewhere classified",65.0,8
 SAUD,alBaraka Bank Egypt S.A.E.,Commercial Banks,64.6,83.8,48.2,42.7,51.3,6.6,4/4,21.9,4.65,0.92078,25.13,38.45,16.056,7.076,0.389,3.88,7881635,n/a,,,2026-12-03
 ORAS,Orascom Construction PLC,Building Construction General Contractors and Operative Builders,64.4,78.4,40.3,84.3,51.8,0,4/4,738,5.28,2.86598,31.91,4.37,46.763,70.116,0.463,,140883462,n/a,,,2026-12-06
 SMFR,Samad Misr EGYFERT.S.A.E,Agricultural Chemicals,64.4,49.0,35.0,89.8,57.7,8.1,4/4,216.48,27.04,1.03971,6.48,13.16,98.75,103.944,,5.64,7029755,n/a,,,2026-12-06
-SCEM,Sinai Cement Co. (S.A.E),"Cement, Hydraulic",64.1,56.2,86.6,39.7,75.5,0,4/4,97,7.8,3.55288,58.37,34.96,26.502,8.196,0.025,,87501857,n/a,,,2026-12-06
+SCEM,Sinai Cement Co. (S.A.E),"Cement, Hydraulic",63.9,55.4,86.6,39.7,75.5,0,4/4,97,7.8,3.62247,58.37,34.96,26.502,8.196,0.025,,87501857,n/a,,,2026-12-06
 ABUK,Abu Qir Fertilizers & Chemical Industries Company (S.A.E),Agricultural Chemicals,63.8,44.0,77.6,30.0,82.9,7.4,4/4,69.02,11.07,3.93355,39.34,32.02,27.962,-31.159,0.003,8.28,201049945,Hold,90.7,31.41,2026-12-06
 EAST,Eastern Company S.A.E,Tobacco Products,63.2,43.9,80.8,44.2,44.9,8.0,4/4,33.77,10.83,7.58125,80.62,22.37,33.934,-11.063,1.738,8.51,823770285,Strong Buy,46.35,37.25,2026-12-06
 MCRO,Macro Group Pharmaceuticals (Macro Capital) S.A.E,"Perfumes, Cosmetics, and Other Toilet Preparations",62.8,34.0,65.6,51.9,68.3,9.7,4/4,1.26,18.55,4.69876,34.96,16.56,32.16,45.655,0.111,8.54,12137314,n/a,,,2026-12-06
@@ -56,7 +56,7 @@ MOIN,Mohandes Insurance Company,Insurance Carriers,54.0,39.5,51.3,56.8,74.3,1.4,
 ELKA,Cairo for Housing and Development Company (S.A.E),Real Estate,53.2,74.5,68.3,4.2,61.9,0,4/4,1.45,2.56,0.42498,18.04,221.15,-13.863,,0.138,,6904385,n/a,,,2026-12-06
 ASPI,Aspire Capital Holding for Financial Investments,"Security Brokers, Dealers, and Flotation Companies",52.3,73.4,42.0,54.2,27.6,0,4/4,0.33,5.75,1.7365,17.18,22.1,23.784,29.51,2.442,,26945009,n/a,,,2026-12-03
 ACAP,A Capital Holding,"Land Subdividers and Developers, Except Cemeteries",51.8,61.3,49.5,70.9,5.6,0,4/4,7.07,11.28,3.10651,42.0,12.14,117.611,16.556,1.794,,26848339,n/a,,,2026-12-03
-ROTO,Rowad Tourism Company,Hotels and Motels,51.6,46.2,39.2,34.7,84.8,4.6,4/4,31.66,17.47,3.61367,14.17,12.86,18.586,,0.113,1.64,5940746,n/a,,,2026-12-06
+ROTO,Rowad Tourism Company,Hotels and Motels,51.7,46.6,39.2,34.7,84.8,4.6,4/4,31.66,17.47,3.61367,14.17,12.86,18.586,,0.113,1.64,5940746,n/a,,,2026-12-06
 PHDC,Palm Hills Developments S.A.E.,"Land Subdividers and Developers, Except Cemeteries",51.5,78.5,31.5,46.5,8.4,5.6,4/4,11.14,7.86,1.66384,22.17,10.07,26.125,1.088,1.71,0.9,33323639,Strong Buy,17.78,59.61,2026-12-06
 SKPC,Sidi Kerir Petrochemicals Co.,Industrial Organic Chemicals,49.1,61.4,32.8,22.4,73.8,4.2,4/4,14.77,18.97,2.14978,14.67,4.84,21.054,-47.496,0.267,3.39,16669703,Hold,17.36,17.54,2026-12-06
 ICFC,International Company for Fertilizers and Chemicals S.A.E,Miscellaneous Non-durable Goods,48.8,,48.4,58.1,34.1,0,3/4,27.44,14.08,,24.28,5.62,45.735,3.928,0.137,,16376165,n/a,,,2026-12-03
