@@ -1,99 +1,93 @@
 ﻿symbol,name,industry,score,scoreValue,scoreQuality,scoreGrowth,scoreSafety,scoreBonus,dataCoverage,price,peRatio,pbRatio,roe,netMargin,revenueGrowth,netIncomeGrowth,debtEquity,dividendYield,dollarVolume,analystRating,priceTarget,upsidePct,lastTradeDate
-HELI,Heliopolis Co. for Housing & Development,"Land Subdividers and Developers, Except Cemeteries",82.7,58.7,82.3,90.8,58.9,8.9,4/4,6.48,6.72,2.48226,40.04,72.97,261.728,101.114,0.587,7.05,40449002,Strong Buy,10.78,66.36,2026-12-06
-MFPC,Misr Fertilizer Production Company,Agricultural Chemicals,81.2,61.9,77.9,80.0,86.9,6.2,4/4,38.55,7.31,2.45604,35.21,45.61,46.245,43.334,0.003,6.47,115135897,Buy,46.5,20.62,2026-12-06
-EGAL,Egypt Aluminum,Primary Production of Aluminum,80.2,60.5,84.2,68.1,94.5,5.5,4/4,296.51,7.76,3.60878,55.06,29.15,23.051,52.09,0.006,2.74,40713195,Buy,382.57,29.02,2026-12-06
-MCQE,Misr Cement (Qena) Company (S.A.E),"Cement, Hydraulic",76.9,61.1,85.3,92.1,52.7,2.0,4/4,179.7,6.52,4.82177,87.84,24.51,42.917,222.126,0.065,0.57,7262036,Hold,213.45,18.78,2026-12-06
-MBSC,Misr Beni Suef Cement Co. S.A.E,"Cement, Hydraulic",76.5,64.0,95.2,60.5,65.4,3.8,4/4,336,5.06,3.28143,95.48,50.86,12.443,58.982,0.016,1.83,24812928,Hold,396.35,17.96,2026-12-06
-DTPP,Delta Co. For Printing & Packaging S.A.E,Commercial Printing,74.6,60.1,72.0,83.1,49.8,6.8,4/4,57.76,9.26,4.2845,61.95,13.38,29.485,121.481,1.082,3.99,10321192,n/a,,,2026-12-06
-ARCC,Arabian Cement Company S.A.E.,"Cement, Hydraulic",73.8,60.0,87.7,61.9,63.9,4.4,4/4,67.09,6.16,4.44975,79.58,30.55,20.132,36.04,0.28,4.38,20617294,Buy,78.23,16.6,2026-12-06
-HDBK,Housing and Development Bank- Egypt (S.A.E),Commercial Banks,73.5,68.0,77.3,54.9,89.4,2.8,4/4,103.02,5.26,2.10316,45.21,60.12,20.96,17.166,0.03,2.47,14107147,Hold,84.19,-18.28,2026-12-06
-QNBE,Qatar National Bank,Commercial Banks,73.4,83.1,56.1,59.7,76.3,5.2,4/4,57,3.96,0.89546,29.3,49.78,23.003,25.697,0.037,3.51,8770590,Strong Buy,70.36,23.44,2026-12-06
-ZMID,Zahraa El Maadi Investment and Development Company SAE,Real Estate,72.2,49.1,82.7,73.3,52.6,6.4,4/4,6.81,9.88,2.58332,35.2,62.65,40.342,33.228,,3.67,77778079,n/a,,,2026-12-03
-MASR,Madinet Masr For Housing and Development,"Land Subdividers and Developers, Except Cemeteries",70.3,84.5,53.4,68.0,28.9,7.5,4/4,6.54,5.12,1.0828,25.44,21.65,48.659,11.838,0.611,2.29,33344491,Strong Buy,12.15,85.78,2026-12-03
-ISMQ,Iron & Steel for Mines & Quarries,Metal Mining,70.0,26.4,92.4,49.8,90.7,8.3,4/4,6.78,13.56,9.42838,72.38,47.17,18.286,11.385,,6.09,5882477,n/a,,,2026-12-06
-ADIB,Abu Dhabi Islamic Bank - Egypt - S.A.E,Commercial Banks,69.2,74.9,64.5,60.5,36.4,6.8,4/4,47.6,4.93,1.48896,37.43,53.12,37.418,26.515,0.239,,23582373,Strong Buy,66.77,40.27,2026-12-06
-POUL,Cairo Poultry Company S.A.E.,Poultry Slaughtering and Processing,67.8,88.4,54.2,35.7,57.5,7.5,4/4,6.92,1.97,1.48408,25.92,10.53,-0.928,-32.812,0.053,4.77,40895747,n/a,,,2026-12-03
-GIHD,Gharbia Islamic Housing Development Company,"Land Subdividers and Developers, Except Cemeteries",67.6,25.4,81.6,98.2,73.2,0,4/4,48.41,16.27,4.29688,30.44,86.07,212.536,259.49,,,7588800,n/a,,,2026-12-03
-ORWE,Oriental Weavers Carpets Company (S.A.E),"Home Furniture, Furnishings, and Equipment Stores",66.9,88.6,34.5,50.4,63.7,7.8,4/4,23.93,7.27,0.73585,14.68,7.67,7.498,59.441,0.492,5.22,11349114,Strong Buy,36.6,52.95,2026-12-03
-EFID,Edita Food Industries Company (S.A.E),Bakery Products,66.6,49.7,72.0,84.2,32.8,4.2,4/4,21,10.64,6.53086,57.76,13.41,35.492,87.106,0.914,2.72,11236827,Buy,24.72,17.71,2026-12-06
-ORHD,Orascom Development Egypt S.A.E.,Hotels and Motels,66.6,76.6,59.1,58.6,36.6,5.7,4/4,11.06,6.92,1.97988,32.9,18.72,31.635,8.511,0.594,1.08,57959222,Strong Buy,16.98,53.53,2026-12-06
-EXPA,Export Development Bank of Egypt (S.A.E.),Commercial Banks,66.6,71.3,56.8,71.2,69.2,0,4/4,13.85,3.38,0.90427,29.85,46.79,32.853,33.079,0.07,,12287595,n/a,,,2026-12-06
-CSAG,Canal Shipping Agencies Company,Water Transportation,66.0,30.7,97.2,60.4,22.7,9.2,4/4,35.68,9.44,6.24981,69.47,684.93,46.248,5.089,,8.13,6069239,n/a,,,2026-12-03
-MPRC,Egyptian Media Production City,Motion Picture and Video Tape Production,66.0,56.2,73.2,62.8,51.9,3.7,4/4,39,7.78,1.79273,23.82,67.31,13.141,59.302,0.004,1.29,13754520,n/a,,,2026-12-06
-BONY,Bonyan for Development and Trade,Real Estate Operators (except Developers) And Lessors,65.9,69.5,67.3,26.0,72.9,7.4,4/4,4.1,3.79,0.58706,16.72,208.6,11.885,-6.545,0.087,,11975272,Strong Buy,6.15,50.0,2026-12-03
-MICH,Misr Chemical Industries Co.,Chemicals and Allied Products,65.9,49.1,78.9,27.7,77.3,9.0,4/4,45.95,9.67,3.19462,33.04,46.95,7.32,-11.551,0.138,7.07,18681432,n/a,,,2026-12-03
-MHOT,Misr Hotels Company,Hotels and Motels,65.8,41.5,86.2,52.4,47.1,7.3,4/4,15.95,10.8,3.38686,43.24,58.5,7.854,4.409,0.249,4.7,9650755,n/a,,,2026-12-03
-ETEL,Telecom Egypt Company,"Telephone Communications, Except Radiotelephone",65.4,67.6,70.8,66.6,25.5,3.4,4/4,130.72,7.96,2.69781,42.23,22.79,19.708,62.614,0.702,1.16,76238649,Buy,156.42,19.66,2026-12-06
-AMIA,Arab Moltaqa Investments Company,"Investors, not elsewhere classified",65.2,42.6,60.2,92.0,60.8,2.2,4/4,15.88,12.74,4.24157,24.28,25.46,161.626,110.911,0.073,0.88,5867692,n/a,,,2026-12-03
-CCAP,QALA For Financial Investments,"Investors, not elsewhere classified",65.0,85.7,32.2,83.2,59.2,0,4/4,5.66,8.48,,46.34,1.45,43.504,,0.616,,211746039,n/a,,,2026-12-06
-SAUD,alBaraka Bank Egypt S.A.E.,Commercial Banks,64.6,83.8,48.2,42.7,51.3,6.6,4/4,21.9,4.65,0.92078,25.13,38.45,16.056,7.076,0.389,3.88,7881635,n/a,,,2026-12-03
-ORAS,Orascom Construction PLC,Building Construction General Contractors and Operative Builders,64.4,78.4,40.3,84.3,51.8,0,4/4,738,5.28,2.86598,31.91,4.37,46.763,70.116,0.463,,140883462,n/a,,,2026-12-06
-SMFR,Samad Misr EGYFERT.S.A.E,Agricultural Chemicals,64.4,49.0,35.0,89.8,57.7,8.1,4/4,216.48,27.04,1.03971,6.48,13.16,98.75,103.944,,5.64,7029755,n/a,,,2026-12-06
-SCEM,Sinai Cement Co. (S.A.E),"Cement, Hydraulic",63.9,55.4,86.6,39.7,75.5,0,4/4,97,7.8,3.62247,58.37,34.96,26.502,8.196,0.025,,87501857,n/a,,,2026-12-06
-ABUK,Abu Qir Fertilizers & Chemical Industries Company (S.A.E),Agricultural Chemicals,63.8,44.0,77.6,30.0,82.9,7.4,4/4,69.02,11.07,3.93355,39.34,32.02,27.962,-31.159,0.003,8.28,201049945,Hold,90.7,31.41,2026-12-06
-EAST,Eastern Company S.A.E,Tobacco Products,63.2,43.9,80.8,44.2,44.9,8.0,4/4,33.77,10.83,7.58125,80.62,22.37,33.934,-11.063,1.738,8.51,823770285,Strong Buy,46.35,37.25,2026-12-06
-MCRO,Macro Group Pharmaceuticals (Macro Capital) S.A.E,"Perfumes, Cosmetics, and Other Toilet Preparations",62.8,34.0,65.6,51.9,68.3,9.7,4/4,1.26,18.55,4.69876,34.96,16.56,32.16,45.655,0.111,8.54,12137314,n/a,,,2026-12-06
-AMOC,Alexandria Mineral Oils Company,Petroleum Refining,62.7,66.6,49.9,38.2,88.2,5.0,4/4,11.79,10.34,3.63071,33.29,3.68,12.273,-1.2,0.007,6.78,46881508,Buy,13.05,10.69,2026-12-06
-COMI,Commercial International Bank Egypt (CIB) S.A.E.,Commercial Banks,62.3,64.4,61.8,38.8,49.7,7.4,4/4,125.5,7.03,1.65376,35.69,43.48,13.173,11.032,0.126,4.78,40167279,Strong Buy,181.85,44.9,2026-12-06
-JUFO,Juhayna Food Industries S.A.E.,Dairy Products,61.1,58.4,50.9,72.6,40.6,4.1,4/4,22.09,13.56,3.4599,31.86,6.76,26.336,70.4,0.908,0.87,10400370,Buy,29.27,32.5,2026-12-06
-FWRY,Fawry for Banking Technology and Electronic Payments S.A.E.,Computer Processing and Data Preparation and Processing Services,61.0,25.8,73.5,76.0,28.0,8.1,4/4,17.9,20.02,6.2541,43.06,28.98,41.669,39.757,0.427,,272899050,Strong Buy,27.38,52.96,2026-12-06
-SCTS,Suez Canal Company for Technology Settling (S.A.E),Educational Services,61.0,15.0,91.7,58.4,59.8,5.4,4/4,523.47,22.17,10.84936,56.15,68.25,20.246,25.761,0.001,2.34,9085345,n/a,,,2026-12-03
-FERC,Ferchem Misr for fertilizers and chemicals S.A.E,Agricultural Chemicals,60.7,38.3,67.7,65.9,17.6,9.8,4/4,66.03,14.92,6.49854,42.09,16.79,409.573,201.081,1.256,9.15,5913251,n/a,,,2026-12-03
-ACAMD,"Arab Co.,for asset management and development","Land Subdividers and Developers, Except Cemeteries",60.6,17.1,89.1,,50.9,8.0,3/4,1.85,19.64,32.49663,191.88,36.59,,,0.019,5.41,132609743,n/a,,,2026-12-03
-MPCI,Memphis Pharmaceuticals & Chemical Industries,Pharmaceutical Preparations,59.9,29.3,83.2,32.0,74.7,6.9,4/4,315.65,14.89,8.51549,59.48,28.07,13.14,-5.012,0.087,4.2,47159373,n/a,,,2026-12-06
-GTWL,Golden Textiles & Clothes Wool,Textile Mill Products,58.0,73.1,32.0,59.4,59.8,2.7,4/4,120,7.11,1.76961,12.03,11.37,22.972,25.456,0.802,1.01,35237400,n/a,,,2026-12-06
-EGCH,Egyptian Chemical Industries,Agricultural Chemicals,57.5,72.6,31.2,81.1,40.6,0,4/4,10.37,11.4,0.4755,6.15,15.94,30.553,81.807,0.315,,15698573,n/a,,,2026-12-06
-OCDI,"Sixth of October for Development and Investment Company ""SODIC"" (S.A.E.)",Real Estate,57.1,70.3,42.4,48.3,42.0,4.9,4/4,25.81,9.51,1.89975,22.16,15.94,52.235,-13.122,0.723,2.18,26724216,n/a,,,2026-12-06
-CIRA,Cairo For Investment And Real Estate Developments-CIRA Education,Real Estate,55.9,26.1,66.4,86.7,27.6,2.4,4/4,38.55,20.0,9.46067,44.47,19.31,32.04,205.587,1.494,0.89,5479073,n/a,,,2026-12-03
-GGCC,Giza General - Contracting and Real Estate Investment S.A.E,Real Estate,55.7,82.8,36.6,46.3,55.2,0,4/4,0.512,7.53,1.16596,17.06,8.05,80.32,-16.519,0.964,,5261658,n/a,,,2026-12-06
-TMGH,Talaat Moustafa Group Holding,"Investors, not elsewhere classified",54.7,59.6,37.5,57.7,41.4,4.9,4/4,87.5,11.51,1.79099,12.68,21.79,35.269,5.651,0.496,0.29,154249725,Strong Buy,145.76,66.58,2026-12-06
-CANA,Suez Canal Bank (S.A.E),Commercial Banks,54.7,59.8,54.9,51.5,45.2,0.7,4/4,33.78,8.13,2.18764,35.06,40.12,33.738,0.143,0.488,0.4,26094037,n/a,,,2026-12-06
-SWDY,El Sewedy Electric Company,Drawing and Insulating of Nonferrous Wire,54.3,59.5,38.8,63.0,53.0,1.1,4/4,115.96,13.98,3.29999,28.65,5.19,29.043,18.185,1.079,0.86,15424883,Hold,117.73,1.53,2026-12-06
-GRCA,Grand Capital for Financial Investments,"Security Brokers, Dealers, and Flotation Companies",54.3,31.8,90.6,61.1,15.5,0,4/4,31.98,11.23,4.04643,44.63,312.55,28.313,,,,6332296,n/a,,,2026-12-03
-EFIH,e-finance for Digital and Financial Investments S.A.E.,Computer Processing and Data Preparation and Processing Services,54.0,15.0,74.4,63.4,57.4,2.7,4/4,24,31.17,7.96702,34.8,32.26,20.172,43.252,0.037,1.23,80077200,Buy,28.1,17.08,2026-12-06
-BQDC,Banque Du Caire S.A.E.,Commercial Banks,54.0,,49.6,57.8,56.5,0,3/4,5.26,4.06,,,39.78,31.843,35.417,0.322,,64759915,n/a,,,2026-12-06
-MOIN,Mohandes Insurance Company,Insurance Carriers,54.0,39.5,51.3,56.8,74.3,1.4,4/4,30.42,18.7,3.43508,19.43,20.05,30.234,8.211,0.007,0.7,11901217,n/a,,,2026-12-03
-ELKA,Cairo for Housing and Development Company (S.A.E),Real Estate,53.2,74.5,68.3,4.2,61.9,0,4/4,1.45,2.56,0.42498,18.04,221.15,-13.863,,0.138,,6904385,n/a,,,2026-12-06
-ASPI,Aspire Capital Holding for Financial Investments,"Security Brokers, Dealers, and Flotation Companies",52.3,73.4,42.0,54.2,27.6,0,4/4,0.33,5.75,1.7365,17.18,22.1,23.784,29.51,2.442,,26945009,n/a,,,2026-12-03
-ACAP,A Capital Holding,"Land Subdividers and Developers, Except Cemeteries",51.8,61.3,49.5,70.9,5.6,0,4/4,7.07,11.28,3.10651,42.0,12.14,117.611,16.556,1.794,,26848339,n/a,,,2026-12-03
-ROTO,Rowad Tourism Company,Hotels and Motels,51.7,46.6,39.2,34.7,84.8,4.6,4/4,31.66,17.47,3.61367,14.17,12.86,18.586,,0.113,1.64,5940746,n/a,,,2026-12-06
-PHDC,Palm Hills Developments S.A.E.,"Land Subdividers and Developers, Except Cemeteries",51.5,78.5,31.5,46.5,8.4,5.6,4/4,11.14,7.86,1.66384,22.17,10.07,26.125,1.088,1.71,0.9,33323639,Strong Buy,17.78,59.61,2026-12-06
-SKPC,Sidi Kerir Petrochemicals Co.,Industrial Organic Chemicals,49.1,61.4,32.8,22.4,73.8,4.2,4/4,14.77,18.97,2.14978,14.67,4.84,21.054,-47.496,0.267,3.39,16669703,Hold,17.36,17.54,2026-12-06
-ICFC,International Company for Fertilizers and Chemicals S.A.E,Miscellaneous Non-durable Goods,48.8,,48.4,58.1,34.1,0,3/4,27.44,14.08,,24.28,5.62,45.735,3.928,0.137,,16376165,n/a,,,2026-12-03
-MTIE,MM Group for Industry and International Trade S.A.E.,Wholesale Trade-Durable Goods,48.1,63.5,44.3,36.7,43.8,0,4/4,6.63,14.32,2.62856,24.77,4.42,17.241,-1.173,0.051,,5295792,n/a,,,2026-12-06
-HRHO,EFG Holding Company S.A.E,"Security and Commodity Brokers, Dealers, Exchanges, and Services",47.7,74.3,27.2,34.1,29.0,4.3,4/4,26.7,10.23,1.02076,12.64,13.5,16.322,-1.994,1.177,1.05,58583485,Buy,35.32,32.28,2026-12-06
-GBCO,GB Corp,Motor Vehicles and Passenger Car Bodies,47.7,87.9,13.1,33.4,13.3,7.0,4/4,21.91,9.4,0.68585,6.94,2.57,28.785,-28.495,1.439,1.6,18419715,Buy,38.08,73.8,2026-12-06
-PHAR,Egyptian International Pharmaceutical Industries Company,Pharmaceutical Preparations,46.7,57.7,45.9,41.0,19.3,2.4,4/4,101.12,13.41,2.80242,20.51,12.55,12.078,8.332,1.651,1.46,36590676,Hold,111.29,10.06,2026-12-06
-AMER,Amer Group Holding Company S.A.E.,Real Estate,46.2,53.9,24.9,76.1,23.4,0,4/4,4.13,21.46,1.92357,15.59,9.97,16.779,276.011,0.922,,73391632,n/a,,,2026-12-06
-LCSW,Lecico Egypt (S.A.E.),Pottery And Related Products,46.2,80.4,16.6,29.2,65.0,0,4/4,40,13.14,0.772,8.26,2.69,20.017,-15.079,0.781,,11225360,n/a,,,2026-12-06
-TALM,Taaleem Management Services Company S.A.E.,Educational Services,45.1,22.6,46.7,47.2,51.3,4.8,4/4,20.02,26.12,7.02105,12.56,22.3,35.842,-7.788,0.695,,5807862,Buy,25.35,26.62,2026-12-06
-PRDC,Pioneers Properties For Urban Development - PRE Group,Real Estate,44.4,75.4,14.1,31.6,36.2,4.2,4/4,6.48,11.01,0.95561,6.87,8.86,17.152,,0.739,1.54,11380435,n/a,,,2026-12-03
-RAYA,Raya Holding Company for Financial Investments (S.A.E),"Computer Programming, Data Processing, And Other Computer Related Services",43.9,69.8,33.7,33.3,22.1,1.2,4/4,6.6,13.63,3.91562,30.54,3.05,16.805,-6.115,2.914,0.61,34029950,n/a,,,2026-12-06
-NIPH,Nile Pharmaceuticals and Chemical Industries Company,Pharmaceutical Preparations,43.7,14.7,50.8,81.8,14.2,1.5,4/4,260,49.74,11.90642,28.26,12.04,65.476,103.909,1.453,0.78,72883720,n/a,,,2026-12-06
-COPR,Copper for Commercial Investment & Real Estate Development,Real Estate,43.6,26.3,47.0,,71.1,0,3/4,0.474,42.84,3.07466,11.07,20.94,,,,,63902720,n/a,,,2026-12-06
-GPIM,GPI for Urban Growth,"Land Subdividers and Developers, Except Cemeteries",42.8,3.6,40.4,76.3,70.1,0,4/4,1.69,249.41,14.6234,7.92,24.32,154.907,22.265,,,18421052,n/a,,,2026-12-03
-ASCM,"ASEC Company for Mining ASCOM, S.A.E",Metal Mining,42.3,73.6,13.5,62.1,4.0,0,4/4,56.3,13.95,0.97638,7.45,3.68,28.536,,2.171,,11542176,n/a,,,2026-12-06
-EMFD,Emaar Misr for Development Company (S.A.E.),"Land Subdividers and Developers, Except Cemeteries",41.7,63.9,39.4,10.6,53.5,0,4/4,12.8,10.5,0.97057,10.53,30.8,-5.962,-38.438,0.052,,16951155,n/a,,,2026-12-06
-MBEG,M.B Engineering,Switchgear and Switchboard Apparatus,41.0,,19.7,79.2,20.0,0,3/4,5.35,35.83,,8.12,4.12,26.074,134.508,1.149,,38548205,n/a,,,2026-12-06
-MOED,"The Egyptian Modern Education Systems, S.A.E.",Educational Services,40.1,41.5,11.6,59.0,62.9,0,4/4,0.512,76.18,0.13334,0.36,10.76,28.248,8.675,0.015,,13339487,n/a,,,2026-12-06
-BTFH,Beltone Holding S.A.E,"Security and Commodity Brokers, Dealers, Exchanges, and Services",38.4,62.6,9.3,37.7,49.6,0,4/4,2.16,26.28,0.94649,4.32,5.44,137.029,-57.929,2.745,,50482658,n/a,,,2026-12-06
-UEGC,"El-Saeed Company for Contracting and Real Estate Investment ""SCCD"" (S.A.E.)",Heavy Construction Other Than Building Construction Contractors,36.6,71.5,4.5,24.4,51.0,0,4/4,1.45,24.39,0.81624,3.17,1.94,26.193,-60.694,1.262,,29137657,n/a,,,2026-12-03
-BIOC,GlaxoSmithKline S.A.E,Pharmaceutical Preparations,36.5,8.9,33.5,67.1,45.7,0.2,4/4,367.03,102.72,13.55498,14.34,8.05,-0.896,213.153,0.911,0.2,42794964,n/a,,,2026-12-06
-IRON,Egyptian Iron and Steel Company,"Steel Works, Blast Furnaces, And Rolling And Finishing Mills",36.2,3.7,68.0,0.4,96.9,0,4/4,25.56,115.36,,,14291.84,-99.934,-88.767,,,5111872,n/a,,,2026-12-06
-CLHO,Cleopatra Hospitals Group S.A.E.,Hospitals,34.6,30.5,34.6,31.7,17.6,4.5,4/4,14.29,41.66,5.5447,20.02,6.01,26.814,-24.208,0.933,,24369980,Hold,17.68,23.72,2026-12-06
-INFI,Ismailia National Co. for Food Industries,"Canned, Frozen, And Preserved Fruits, Vegetables, and Food Specialties",34.5,14.0,52.1,13.9,74.8,0.0,4/4,131.2,48.9,9.62759,20.69,12.98,7.284,-33.051,0.049,0.12,22556035,n/a,,,2026-12-03
-NCCW,Nasr Company for Civil Works,Heavy Construction Other Than Building Construction Contractors,34.3,30.9,45.1,14.2,53.4,0,4/4,5.2,25.72,4.09253,16.99,18.0,-14.348,-24.775,0.336,,9064541,n/a,,,2026-12-03
-EFIC,Egyptian Financial and Industrial SAE,Agricultural Chemicals,32.3,38.0,16.6,14.2,47.6,5.2,4/4,157.44,52.69,5.07132,12.56,2.5,18.846,-74.358,2.675,2.3,9860152,n/a,,,2026-12-06
-RMDA,Tenth of Ramadan for Pharmaceutical Industries and Diagnostic Reagents (Rameda) (S.A.E),Pharmaceutical Preparations,31.0,28.3,37.3,23.7,28.4,1.2,4/4,5.1,30.05,4.09809,15.72,7.74,11.521,-12.005,0.966,0.79,8028517,Hold,5.19,1.76,2026-12-06
-CERA,The Arab Ceramic Co.,Structural Clay Products,29.6,58.9,9.4,19.4,28.6,0,4/4,1.02,33.24,2.35185,7.28,1.4,20.402,-65.632,2.545,,11916036,n/a,,,2026-12-03
-SNFC,Sharkia National Company for Food Security,Grain Mill Products,29.4,0.7,27.7,35.9,79.4,0,4/4,11.41,816.04,39.54401,4.51,13.25,12.092,1.795,,,7848688,n/a,,,2026-12-06
-ARAB,Arab Developers Holding,"Land Subdividers and Developers, Except Cemeteries",28.7,36.7,10.6,23.2,58.0,0,4/4,0.27,31.37,2.69113,4.52,6.09,-3.222,4.794,1.137,,165962784,n/a,,,2026-12-06
-AFMC,Alexandria Flour Mills,Miscellaneous Food Preparations And Kindred Products,28.7,7.2,42.4,17.8,55.7,1.0,4/4,132.35,103.6,17.34056,16.47,10.58,0.831,-23.912,,0.58,8181215,n/a,,,2026-12-06
-AMES,Alexandria New Medical Center,"Miscellaneous Health And Allied Services, Not Elsewhere Classified",27.5,6.1,41.0,28.4,39.9,0.3,4/4,36.4,99.08,20.52247,14.46,10.21,10.449,-0.845,0.058,0.28,113193153,n/a,,,2026-12-06
-EEII,Arab Engineering Industries,Refrigeration And Service Industry Machinery,26.6,36.0,4.8,4.2,61.4,4.1,4/4,2.04,132.76,2.95476,2.49,2.23,-18.529,-78.542,0.465,1.51,9461210,n/a,,,2026-12-06
-FCMD,International Company For Medical Industries S.A.E.,"Orthopedic, Prosthetic, and Surgical Appliances and Supplies",26.5,7.2,21.5,46.3,42.5,0,4/4,9.75,193.56,16.67499,14.44,4.2,22.391,,0.194,,9568718,n/a,,,2026-12-06
-AFDI,Al Ahly for Development & Investment,"Security and Commodity Brokers, Dealers, Exchanges, and Services",25.9,36.7,31.9,5.3,26.8,0,4/4,50.57,26.35,2.6553,10.84,21.19,-6.164,,1.781,,10261007,n/a,,,2026-12-06
-AMII,Arabian Metal Industries and Industrial Investments,Miscellaneous Fabricated Metal Products,25.4,21.2,0.4,19.7,69.5,3.6,4/4,8.09,1359.89,5.19503,0.38,0.26,27.932,-88.945,0.484,1.24,6564736,n/a,,,2026-12-03
-CCRS,Gulf Canadian Company for Arab Real Estate Investment,Real Estate,22.5,18.4,29.0,,17.5,0,3/4,2.18,150.9,4.22705,6.16,,,,,,27381162,n/a,,,2026-12-06
-CRST,Creast Mark For Contracting And Real Estate Development,"Water, Sewer, Pipeline, and Communications and Power Line Construction",22.0,29.8,21.6,4.2,37.0,0,4/4,1.04,29.56,3.88314,6.4,16.1,-20.501,-63.838,0.169,,179273298,n/a,,,2026-12-06
-KABO,El-Nasr Clothing & Textiles Co. (KABO),Apparel and Other Finished Products Made From Fabrics and Similar Materials,16.6,17.9,5.5,17.8,34.4,0,4/4,7.64,137.94,8.55364,2.36,2.3,21.364,-80.102,0.485,,16510896,n/a,,,2026-12-03
+HELI,Heliopolis Co. for Housing & Development,"Land Subdividers and Developers, Except Cemeteries",83.8,56.0,85.6,92.2,59.8,9.2,4/4,6.34,6.72,2.42863,40.04,72.97,261.728,101.114,0.587,7.05,39575104,Strong Buy,10.78,70.03,2026-12-06
+MFPC,Misr Fertilizer Production Company,Agricultural Chemicals,80.5,57.6,81.6,79.8,88.1,5.5,4/4,39.2,7.31,2.49745,35.21,45.61,46.245,43.334,0.003,6.47,117077229,Buy,46.5,18.62,2026-12-06
+EGAL,Egypt Aluminum,Primary Production of Aluminum,79.9,57.6,85.0,68.0,95.4,5.8,4/4,291.5,7.76,3.5478,55.06,29.15,23.051,52.09,0.006,2.74,40025282,Buy,382.57,31.24,2026-12-06
+MCQE,Misr Cement (Qena) Company (S.A.E),"Cement, Hydraulic",77.2,59.8,86.6,93.6,51.8,2.1,4/4,176.5,6.52,4.73591,87.84,24.51,42.917,222.126,0.065,0.57,7132718,Hold,213.45,20.93,2026-12-06
+MBSC,Misr Beni Suef Cement Co. S.A.E,"Cement, Hydraulic",76.3,61.7,97.1,59.5,65.6,3.9,4/4,328.05,5.06,3.28143,95.48,50.86,12.443,58.982,0.016,1.83,24225836,Hold,396.35,20.82,2026-12-06
+DTPP,Delta Co. For Printing & Packaging S.A.E,Commercial Printing,75.1,58.0,73.8,84.7,49.8,7.0,4/4,56.41,9.26,4.18436,61.95,13.38,29.485,121.481,1.082,3.99,10079959,n/a,,,2026-12-06
+ARCC,Arabian Cement Company S.A.E.,"Cement, Hydraulic",74.2,59.1,88.7,61.0,66.3,4.7,4/4,67.16,6.16,4.44975,79.58,30.55,20.132,36.04,0.28,4.38,20638805,Buy,78.23,16.48,2026-12-06
+QNBE,Qatar National Bank,Commercial Banks,74.0,81.6,60.0,58.2,77.0,5.4,4/4,57,3.96,0.89546,29.3,49.78,23.003,25.697,0.037,3.51,8770590,Strong Buy,70.36,23.44,2026-12-06
+HDBK,Housing and Development Bank- Egypt (S.A.E),Commercial Banks,73.1,65.6,79.4,53.1,90.1,2.8,4/4,101.32,5.26,2.06846,45.21,60.12,20.96,17.166,0.03,2.47,13874356,Hold,84.19,-16.91,2026-12-06
+AXPH,Alexandria Co. For Pharmaceuticals & Chemical Industries,Pharmaceutical Preparations,72.8,46.9,77.8,61.9,81.8,7.7,4/4,1302.77,10.97,4.96228,57.43,17.93,18.45,49.74,0.01,4.84,10121220,n/a,,,2026-12-06
+ZMID,Zahraa El Maadi Investment and Development Company SAE,Real Estate,72.2,45.7,86.0,72.0,53.8,6.6,4/4,6.72,9.75,2.54918,35.2,62.65,40.342,33.228,,3.72,40737876,n/a,,,2026-12-06
+ENGC,Industrial Engineering Company for Construction and Development (ICON) (S.A.E.),Fabricated Structural Metal Products,71.8,83.6,62.4,61.5,42.9,6.2,4/4,36.92,5.44,1.60871,38.85,11.84,23.316,26.016,0.634,3.39,8348978,n/a,,,2026-12-06
+MASR,Madinet Masr For Housing and Development,"Land Subdividers and Developers, Except Cemeteries",70.9,83.9,56.1,67.6,28.6,7.7,4/4,6.45,5.05,1.0679,25.44,21.65,48.659,11.838,0.611,2.33,18220586,Strong Buy,12.15,88.37,2026-12-06
+ISMQ,Iron & Steel for Mines & Quarries,Metal Mining,70.0,24.3,94.1,48.5,91.4,8.6,4/4,6.9,13.56,9.59525,72.38,47.17,18.286,11.385,,6.09,5986592,n/a,,,2026-12-06
+ADIB,Abu Dhabi Islamic Bank - Egypt - S.A.E,Commercial Banks,69.8,72.8,68.1,60.1,37.0,7.0,4/4,47.08,4.93,1.48896,37.43,53.12,37.418,26.515,0.239,,23324750,Strong Buy,66.77,41.82,2026-12-06
+PRMH,Prime Holding S.A.E,"Security and Commodity Brokers, Dealers, Exchanges, and Services",69.5,70.2,66.2,87.2,45.6,0,4/4,2.04,6.24,1.40072,24.9,41.07,57.831,72.512,0.387,,12470669,n/a,,,2026-12-06
+POUL,Cairo Poultry Company S.A.E.,Poultry Slaughtering and Processing,68.5,87.0,56.9,36.3,56.2,7.9,4/4,6.81,1.94,1.48408,25.92,10.53,-0.928,-32.812,0.053,4.85,41330244,n/a,,,2026-12-06
+EXPA,Export Development Bank of Egypt (S.A.E.),Commercial Banks,68.4,74.4,61.1,69.8,68.9,0,4/4,13.66,3.38,0.89186,29.85,46.79,32.853,33.079,0.07,,12119029,n/a,,,2026-12-06
+ORWE,Oriental Weavers Carpets Company (S.A.E),"Home Furniture, Furnishings, and Equipment Stores",67.5,87.5,36.7,49.5,64.8,8.2,4/4,23.62,7.18,0.73585,14.68,7.67,7.498,59.441,0.492,5.29,6075914,Strong Buy,36.6,54.95,2026-12-06
+AMIA,Arab Moltaqa Investments Company,"Investors, not elsewhere classified",66.4,41.2,62.9,93.9,61.3,2.5,4/4,15.59,12.5,4.16411,24.28,25.46,161.626,110.911,0.073,0.9,10528738,n/a,,,2026-12-06
+ORHD,Orascom Development Egypt S.A.E.,Hotels and Motels,66.1,74.0,61.9,57.6,36.1,5.5,4/4,11,6.92,1.96914,32.9,18.72,31.635,8.511,0.594,1.08,57644796,Strong Buy,16.98,54.36,2026-12-06
+MPRC,Egyptian Media Production City,Motion Picture and Video Tape Production,66.1,53.4,76.4,62.3,52.0,3.8,4/4,38.66,7.78,1.7771,23.82,67.31,13.141,59.302,0.004,1.29,13634609,n/a,,,2026-12-06
+ETEL,Telecom Egypt Company,"Telephone Communications, Except Radiotelephone",65.9,66.7,73.3,66.8,24.9,3.4,4/4,129.5,7.96,2.67263,42.23,22.79,19.708,62.614,0.702,1.16,75527120,Buy,158.42,22.33,2026-12-06
+CSAG,Canal Shipping Agencies Company,Water Transportation,65.9,30.4,97.4,60.3,20.4,9.5,4/4,34.34,9.08,6.01509,69.47,684.93,46.248,5.089,,8.44,6382982,n/a,,,2026-12-06
+EFID,Edita Food Industries Company (S.A.E),Bakery Products,65.4,41.0,73.8,85.6,31.4,4.9,4/4,21.2,10.64,6.53086,57.76,13.41,35.492,87.106,0.914,2.72,11343844,Buy,26.05,22.88,2026-12-06
+SAUD,alBaraka Bank Egypt S.A.E.,Commercial Banks,65.3,82.8,51.2,41.7,52.5,6.8,4/4,22,4.67,0.92499,25.13,38.45,16.056,7.076,0.389,3.86,10137820,n/a,,,2026-12-06
+SMFR,Samad Misr EGYFERT.S.A.E,Agricultural Chemicals,65.3,46.7,37.2,92.0,58.1,8.4,4/4,223.92,27.04,1.07544,6.48,13.16,98.75,103.944,,5.64,7271354,n/a,,,2026-12-06
+CCAP,QALA For Financial Investments,"Investors, not elsewhere classified",65.0,84.1,32.2,84.3,60.1,0,4/4,5.7,8.48,,46.34,1.45,43.504,,0.616,,213242478,n/a,,,2026-12-06
+ORAS,Orascom Construction PLC,Building Construction General Contractors and Operative Builders,64.9,77.1,42.0,84.8,53.1,0,4/4,722.52,5.28,2.86337,31.91,4.37,46.763,70.116,0.463,,137928345,n/a,,,2026-12-06
+ABUK,Abu Qir Fertilizers & Chemical Industries Company (S.A.E),Agricultural Chemicals,64.1,41.9,81.0,30.9,83.8,7.0,4/4,72.45,11.07,3.93355,39.34,32.02,27.962,-31.159,0.003,8.28,211041271,Hold,90.7,25.19,2026-12-06
+EAST,Eastern Company S.A.E,Tobacco Products,63.6,42.3,82.9,44.3,45.1,8.2,4/4,33.48,10.83,7.58125,80.62,22.37,33.934,-11.063,1.738,8.51,816696154,Strong Buy,46.35,38.44,2026-12-06
+SCEM,Sinai Cement Co. (S.A.E),"Cement, Hydraulic",63.6,53.0,87.9,39.9,75.7,0,4/4,98.9,7.8,3.62247,58.37,34.96,26.502,8.196,0.025,,89215811,n/a,,,2026-12-06
+MCRO,Macro Group Pharmaceuticals (Macro Capital) S.A.E,"Perfumes, Cosmetics, and Other Toilet Preparations",63.3,32.8,68.2,51.2,69.2,9.8,4/4,1.25,18.55,4.66147,34.96,16.56,32.16,45.655,0.111,8.54,12040986,n/a,,,2026-12-06
+AMOC,Alexandria Mineral Oils Company,Petroleum Refining,63.1,65.7,51.9,36.7,90.0,5.1,4/4,11.8,10.34,3.63071,33.29,3.68,12.273,-1.2,0.007,6.78,46921272,Buy,13.05,10.59,2026-12-06
+COMI,Commercial International Bank Egypt (CIB) S.A.E.,Commercial Banks,63.0,64.2,65.6,37.3,49.2,7.4,4/4,125.5,7.03,1.65376,35.69,43.48,13.173,11.032,0.126,4.78,40167279,Strong Buy,181.85,44.9,2026-12-06
+GTWL,Golden Textiles & Clothes Wool,Textile Mill Products,62.2,85.5,34.4,57.9,60.2,2.7,4/4,49.7,7.11,0.73291,12.03,11.37,22.972,25.456,0.802,1.01,14594156,n/a,,,2026-12-06
+JUFO,Juhayna Food Industries S.A.E.,Dairy Products,61.3,56.9,53.3,73.1,40.0,4.0,4/4,22.09,13.56,3.4599,31.86,6.76,26.336,70.4,0.908,0.87,10400370,Buy,29.27,32.5,2026-12-06
+ACAMD,"Arab Co.,for asset management and development","Land Subdividers and Developers, Except Cemeteries",61.3,16.3,90.9,,50.9,8.2,3/4,1.84,19.53,32.32097,191.88,36.59,,,0.019,5.44,100295178,n/a,,,2026-12-06
+FWRY,Fawry for Banking Technology and Electronic Payments S.A.E.,Computer Processing and Data Preparation and Processing Services,61.2,25.2,76.2,75.2,28.8,7.7,4/4,18.62,20.02,6.2541,43.06,28.98,41.669,39.757,0.427,,283875995,Strong Buy,27.38,47.05,2026-12-06
+MPCI,Memphis Pharmaceuticals & Chemical Industries,Pharmaceutical Preparations,59.5,27.4,84.0,30.8,75.2,7.1,4/4,314.11,14.89,8.47394,59.48,28.07,13.14,-5.012,0.087,4.2,46929290,n/a,,,2026-12-06
+EGCH,Egyptian Chemical Industries,Agricultural Chemicals,57.9,70.7,33.2,82.2,41.0,0,4/4,10.29,11.4,0.4755,6.15,15.94,30.553,81.807,0.315,,15577465,n/a,,,2026-12-06
+OCDI,"Sixth of October for Development and Investment Company ""SODIC"" (S.A.E.)",Real Estate,57.2,66.8,45.1,49.2,42.1,5.0,4/4,25.23,9.51,1.89975,22.16,15.94,52.235,-13.122,0.723,2.18,26123672,n/a,,,2026-12-06
+CIRA,Cairo For Investment And Real Estate Developments-CIRA Education,Real Estate,56.3,25.2,68.6,87.8,27.1,2.1,4/4,38.97,20.22,9.56374,44.47,19.31,32.04,205.587,1.494,0.88,6763516,n/a,,,2026-12-06
+GGCC,Giza General - Contracting and Real Estate Investment S.A.E,Real Estate,56.2,81.3,38.5,47.8,55.4,0,4/4,0.518,7.53,1.17962,17.06,8.05,80.32,-16.519,0.964,,5323318,n/a,,,2026-12-06
+BQDC,Banque Du Caire S.A.E.,Commercial Banks,56.0,,53.4,57.1,59.3,0,3/4,5.21,4.06,,,39.78,31.843,35.417,0.322,,64144327,n/a,,,2026-12-06
+EFIH,e-finance for Digital and Financial Investments S.A.E.,Computer Processing and Data Preparation and Processing Services,54.9,14.9,77.3,62.6,56.7,3.1,4/4,23.51,31.17,7.80436,34.8,32.26,20.172,43.252,0.037,1.23,78442290,Buy,28.1,19.52,2026-12-06
+CANA,Suez Canal Bank (S.A.E),Commercial Banks,54.6,56.4,57.5,51.7,45.5,0.7,4/4,33.25,8.13,2.15332,35.06,40.12,33.738,0.143,0.488,0.4,25684628,n/a,,,2026-12-06
+TMGH,Talaat Moustafa Group Holding,"Investors, not elsewhere classified",54.5,56.9,40.2,57.4,41.7,4.8,4/4,87.3,11.51,1.79099,12.68,21.79,35.269,5.651,0.496,0.29,153897154,Strong Buy,145.76,66.96,2026-12-06
+SWDY,El Sewedy Electric Company,Drawing and Insulating of Nonferrous Wire,54.0,57.7,40.8,61.8,53.1,1.1,4/4,116.89,13.98,3.32645,28.65,5.19,29.043,18.185,1.079,0.86,15548591,Hold,117.73,0.72,2026-12-06
+ELKA,Cairo for Housing and Development Company (S.A.E),Real Estate,53.4,73.2,70.8,3.4,62.5,0,4/4,1.42,2.56,0.42498,18.04,221.15,-13.863,,0.138,,6761536,n/a,,,2026-12-06
+ROTO,Rowad Tourism Company,Hotels and Motels,52.5,46.2,41.7,34.8,85.2,4.6,4/4,30.55,17.47,3.48698,14.17,12.86,18.586,,0.113,1.64,5732463,n/a,,,2026-12-06
+ASPI,Aspire Capital Holding for Financial Investments,"Security Brokers, Dealers, and Flotation Companies",51.8,69.4,44.6,53.6,28.2,0,4/4,0.334,5.82,1.75755,17.18,22.1,23.784,29.51,2.442,,171316607,n/a,,,2026-12-06
+PHDC,Palm Hills Developments S.A.E.,"Land Subdividers and Developers, Except Cemeteries",50.9,75.6,33.0,46.6,7.7,5.5,4/4,11.1,7.86,1.65786,22.17,10.07,26.125,1.088,1.71,0.9,33203985,Strong Buy,17.78,60.18,2026-12-06
+ICFC,International Company for Fertilizers and Chemicals S.A.E,Miscellaneous Non-durable Goods,49.8,,50.3,58.3,34.5,0,3/4,27.27,13.99,,24.28,5.62,45.735,3.928,0.137,,31587741,n/a,,,2026-12-06
+SKPC,Sidi Kerir Petrochemicals Co.,Industrial Organic Chemicals,49.2,59.6,34.9,22.4,76.1,3.9,4/4,14.75,18.97,2.14978,14.67,4.84,21.054,-47.496,0.267,3.39,16647130,Hold,17.07,15.73,2026-12-06
+GBCO,GB Corp,Motor Vehicles and Passenger Car Bodies,47.9,86.8,14.7,34.0,12.8,7.1,4/4,21.86,9.4,0.68428,6.94,2.57,28.785,-28.495,1.439,1.6,18377680,Buy,38.08,74.2,2026-12-06
+MTIE,MM Group for Industry and International Trade S.A.E.,Wholesale Trade-Durable Goods,47.9,61.5,46.3,36.3,43.5,0,4/4,6.63,14.32,2.62856,24.77,4.42,17.241,-1.173,0.051,,5295792,n/a,,,2026-12-06
+HRHO,EFG Holding Company S.A.E,"Security and Commodity Brokers, Dealers, Exchanges, and Services",47.6,72.2,29.2,33.5,28.0,4.6,4/4,26.6,10.23,1.01694,12.64,13.5,16.322,-1.994,1.177,1.05,58364071,Buy,35.32,32.78,2026-12-06
+LCSW,Lecico Egypt (S.A.E.),Pottery And Related Products,46.7,79.9,18.4,29.9,65.0,0,4/4,39.84,13.14,0.76891,8.26,2.69,20.017,-15.079,0.781,,11180459,n/a,,,2026-12-06
+TALM,Taaleem Management Services Company S.A.E.,Educational Services,46.3,22.1,49.3,47.5,50.8,5.3,4/4,19.85,26.12,7.02105,12.56,22.3,35.842,-7.788,0.695,,5758545,Buy,25.35,27.71,2026-12-06
+AMER,Amer Group Holding Company S.A.E.,Real Estate,46.0,52.4,26.8,76.0,21.5,0,4/4,4.03,21.46,1.87699,15.59,9.97,16.779,276.011,0.922,,71614595,n/a,,,2026-12-06
+PHAR,Egyptian International Pharmaceutical Industries Company,Pharmaceutical Preparations,45.7,55.0,48.0,39.2,17.9,2.3,4/4,102.61,13.41,2.84371,20.51,12.55,12.078,8.332,1.651,1.46,37129839,Hold,111.29,8.46,2026-12-06
+NIPH,Nile Pharmaceuticals and Chemical Industries Company,Pharmaceutical Preparations,44.7,14.5,53.9,82.6,13.8,1.4,4/4,255.02,49.74,11.90642,28.26,12.04,65.476,103.909,1.453,0.78,71487716,n/a,,,2026-12-06
+RAYA,Raya Holding Company for Financial Investments (S.A.E),"Computer Programming, Data Processing, And Other Computer Related Services",44.3,69.4,35.7,32.7,22.1,1.2,4/4,6.61,13.63,3.92155,30.54,3.05,16.805,-6.115,2.914,0.61,34081510,n/a,,,2026-12-06
+COPR,Copper for Commercial Investment & Real Estate Development,Real Estate,44.3,24.4,49.7,,73.1,0,3/4,0.487,42.84,3.07466,11.07,20.94,,,,,65655326,n/a,,,2026-12-06
+PRDC,Pioneers Properties For Urban Development - PRE Group,Real Estate,43.7,73.0,15.3,30.3,35.6,4.3,4/4,6.4,10.87,0.95561,6.87,8.86,17.152,,0.739,1.56,5038278,n/a,,,2026-12-06
+GPIM,GPI for Urban Growth,"Land Subdividers and Developers, Except Cemeteries",43.6,4.2,42.7,75.1,72.0,0,4/4,1.7,250.89,14.6234,7.92,24.32,154.907,22.265,,,21965188,n/a,,,2026-12-06
+ASCM,"ASEC Company for Mining ASCOM, S.A.E",Metal Mining,42.8,73.4,14.7,62.9,4.2,0,4/4,54.85,13.95,0.95123,7.45,3.68,28.536,,2.171,,11244908,n/a,,,2026-12-06
+MBEG,M.B Engineering,Switchgear and Switchboard Apparatus,42.2,,21.6,81.0,18.5,0,3/4,5.35,35.83,,8.12,4.12,26.074,134.508,1.149,,38548205,n/a,,,2026-12-06
+EMFD,Emaar Misr for Development Company (S.A.E.),"Land Subdividers and Developers, Except Cemeteries",41.4,60.7,42.3,10.5,52.6,0,4/4,12.8,10.5,0.97057,10.53,30.8,-5.962,-38.438,0.052,,16951155,n/a,,,2026-12-06
+MOED,"The Egyptian Modern Education Systems, S.A.E.",Educational Services,39.8,40.9,12.3,58.2,61.9,0,4/4,0.52,76.18,0.13334,0.36,10.76,28.248,8.675,0.015,,13547916,n/a,,,2026-12-06
+BTFH,Beltone Holding S.A.E,"Security and Commodity Brokers, Dealers, Exchanges, and Services",38.7,62.0,10.2,38.3,49.5,0,4/4,2.13,26.28,0.94649,4.32,5.44,137.029,-57.929,2.745,,49781510,n/a,,,2026-12-06
+BIOC,GlaxoSmithKline S.A.E,Pharmaceutical Preparations,37.0,8.4,35.6,68.0,44.3,0.2,4/4,367.2,102.72,13.55498,14.34,8.05,-0.896,213.153,0.911,0.2,42814786,n/a,,,2026-12-06
+UEGC,"El-Saeed Company for Contracting and Real Estate Investment ""SCCD"" (S.A.E.)",Heavy Construction Other Than Building Construction Contractors,37.0,71.9,4.8,24.9,51.5,0,4/4,1.41,23.72,0.79372,3.17,1.94,26.193,-60.694,1.262,,14560560,n/a,,,2026-12-06
+CLHO,Cleopatra Hospitals Group S.A.E.,Hospitals,36.0,31.0,35.6,32.6,19.2,5.0,4/4,13.91,41.66,5.39726,18.27,6.01,26.814,-24.208,0.878,,23721933,Hold,17.68,27.1,2026-12-06
+NCCW,Nasr Company for Civil Works,Heavy Construction Other Than Building Construction Contractors,35.2,30.1,47.6,14.2,55.4,0,4/4,5.26,26.02,4.13976,16.99,18.0,-14.348,-24.775,0.336,,5490057,n/a,,,2026-12-06
+INFI,Ismailia National Co. for Food Industries,"Canned, Frozen, And Preserved Fruits, Vegetables, and Food Specialties",35.1,13.0,54.6,14.0,75.3,0.0,4/4,135.74,50.59,9.96074,20.69,12.98,7.284,-33.051,0.049,0.11,59543437,n/a,,,2026-12-06
+EFIC,Egyptian Financial and Industrial SAE,Agricultural Chemicals,32.6,37.5,18.4,13.6,48.0,5.2,4/4,158.1,52.69,5.09258,12.56,2.5,18.846,-74.358,2.675,2.3,9901487,n/a,,,2026-12-06
+RMDA,Tenth of Ramadan for Pharmaceutical Industries and Diagnostic Reagents (Rameda) (S.A.E),Pharmaceutical Preparations,31.5,28.1,39.6,23.6,26.8,1.3,4/4,5.07,30.05,4.07399,15.72,7.74,11.521,-12.005,0.966,0.79,7981290,Buy,5.55,9.47,2026-12-06
+SNFC,Sharkia National Company for Food Security,Grain Mill Products,29.9,0.7,29.9,34.6,80.6,0,4/4,11.52,816.04,39.92524,4.51,13.25,12.092,1.795,,,7924355,n/a,,,2026-12-06
+CERA,The Arab Ceramic Co.,Structural Clay Products,29.7,58.2,10.3,19.2,29.2,0,4/4,1.01,32.91,2.3288,7.28,1.4,20.402,-65.632,2.545,,13124742,n/a,,,2026-12-06
+AFMC,Alexandria Flour Mills,Miscellaneous Food Preparations And Kindred Products,29.4,6.4,45.1,18.1,55.9,1.1,4/4,130.18,103.6,17.05625,16.47,10.58,0.831,-23.912,,0.58,8047077,n/a,,,2026-12-06
+ARAB,Arab Developers Holding,"Land Subdividers and Developers, Except Cemeteries",28.3,34.8,11.7,22.6,57.8,0,4/4,0.264,31.37,2.63133,4.52,6.09,-3.222,4.794,1.137,,162274722,n/a,,,2026-12-06
+AMES,Alexandria New Medical Center,"Miscellaneous Health And Allied Services, Not Elsewhere Classified",28.1,6.1,43.6,27.4,40.0,0.4,4/4,35.37,99.08,19.94175,14.46,10.21,10.449,-0.845,0.058,0.28,109990160,n/a,,,2026-12-06
+FCMD,International Company For Medical Industries S.A.E.,"Orthopedic, Prosthetic, and Surgical Appliances and Supplies",27.0,6.9,23.5,46.1,42.4,0,4/4,9.75,193.56,16.67499,14.44,4.2,22.391,,0.194,,9568718,n/a,,,2026-12-06
+EEII,Arab Engineering Industries,Refrigeration And Service Industry Machinery,25.9,33.7,5.1,2.8,63.0,4.1,4/4,2.06,132.76,2.98373,2.49,2.23,-18.529,-78.542,0.465,1.51,9553967,n/a,,,2026-12-06
+AFDI,Al Ahly for Development & Investment,"Security and Commodity Brokers, Dealers, Exchanges, and Services",25.7,34.4,34.3,4.5,26.3,0,4/4,51.02,26.35,2.6553,10.84,21.19,-6.164,,1.781,,10352315,n/a,,,2026-12-06
+AMII,Arabian Metal Industries and Industrial Investments,Miscellaneous Fabricated Metal Products,24.8,19.1,0.4,19.9,70.5,3.4,4/4,8.37,1406.96,5.37484,0.38,0.26,27.932,-88.945,0.484,1.2,21452109,n/a,,,2026-12-06
+CCRS,Gulf Canadian Company for Arab Real Estate Investment,Real Estate,22.9,18.4,30.8,,16.1,0,3/4,2.23,150.9,4.324,6.16,,,,,,28009170,n/a,,,2026-12-06
+CRST,Creast Mark For Contracting And Real Estate Development,"Water, Sewer, Pipeline, and Communications and Power Line Construction",22.2,29.0,23.3,3.3,37.6,0,4/4,1.02,29.56,3.80846,6.4,16.1,-20.501,-63.838,0.169,,175825734,n/a,,,2026-12-06
+ICID,International Co. For Investment & Development,Real Estate,19.3,3.4,34.2,11.9,33.3,0,4/4,17.87,372.07,12.21893,3.64,32.88,15.804,-70.964,,,5493399,n/a,,,2026-12-06
+KABO,El-Nasr Clothing & Textiles Co. (KABO),Apparel and Other Finished Products Made From Fabrics and Similar Materials,16.1,17.2,5.8,16.6,33.9,0,4/4,7.61,137.4,8.52005,2.36,2.3,21.364,-80.102,0.485,,15046560,n/a,,,2026-12-06
